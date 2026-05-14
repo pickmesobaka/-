@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поставщик Дальнего Востока</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <section class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-12 col-lg-6 text-center text-lg-start">
+                    <h1 class="hero-title">Поставщик Дальнего Востока</h1>
+                    <p class="hero-text">
+                        Наши клиенты получают полный спектр услуг по работе с Китаем.
+                        Начиная с подбора производителя заканчивая доставкой товара до двери.
+                        Настолько прозрачных сделок с Китаем вы еще не осуществляли.
+                    </p>
+                    <a href="#" class="btn-hero">Узнать больше</a>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="hero-image-wrapper text-center">
+                        <img src="./images/L1.png" alt="Truck" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <img src="./images/L2.png" alt="Factory" class="img-fluid">
+                        </div>
+                        <h3>Поиск производителей по товару</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod incididunt ut.</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <img src="./images/L3.png" alt="Search" class="img-fluid">
+                        </div>
+                        <h3>Поиск конкретного производителя</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod incididunt ut.</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 mx-md-auto mx-lg-0">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <img src="./images/L4.png" alt="Package" class="img-fluid">
+                        </div>
+                        <h3>Доставка образцов товаров</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod incididunt ut.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="poll-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center">В какой сфере вы работаете?</h2>
+            <p class="section-subtitle text-center">
+                Мы проводим опрос среди пользователей сайта, чтобы предоставить Вам информацию
+                соответствующую сфере Вашей деятельности.
+            </p>
+
+            <div class="row gy-4 align-items-stretch">
+                <div class="col-12 col-lg-6">
+                    <div class="poll-options h-100">
+                        <div class="poll-option">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="poll" id="option1">
+                                <label class="form-check-label" for="option1">
+                                    <strong>Я работаю на производстве</strong>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="poll-option active">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="poll" id="option2" checked>
+                                <label class="form-check-label" for="option2">
+                                    <strong>Я поставляю товары</strong>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="poll-option">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="poll" id="option3">
+                                <label class="form-check-label" for="option3">
+                                    <strong>Я помогаю подобрать оборудование</strong>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-6">
+                    <div class="poll-results h-100 d-flex flex-column justify-content-center text-center text-lg-start">
+                        <p>Проголосовало:</p>
+                        <h3>1 107 <span>пользователей</span></h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us-section py-5">
+        <div class="why-us-header">
+            <div class="container">
+                <div class="row align-items-center gy-4">
+                    <div class="col-12 col-lg-6 text-center text-lg-start">
+                        <h2>Почему с нами выгоднее?</h2>
+                    </div>
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <img src="./images/L5.png" alt="Truck and ship" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mt-4">
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <div class="benefit-item h-100">
+                        <div class="benefit-icon">
+                            <img src="./images/L6.png" alt="1" class="img-fluid">
+                        </div>
+                        <div class="benefit-content">
+                            <h4>Lorem ipsum dolor sit amet</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod ut.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="benefit-item h-100">
+                        <div class="benefit-icon">
+                            <img src="./images/L7.png" alt="2" class="img-fluid">
+                        </div>
+                        <div class="benefit-content">
+                            <h4>Lorem ipsum dolor sit amet</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod ut.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="benefit-item h-100">
+                        <div class="benefit-icon">
+                            <img src="./images/L8.png" alt="3" class="img-fluid">
+                        </div>
+                        <div class="benefit-content">
+                            <h4>Lorem ipsum dolor sit amet</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod ut.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="benefit-item h-100">
+                        <div class="benefit-icon">
+                            <img src="./images/L9.png" alt="4" class="img-fluid">
+                        </div>
+                        <div class="benefit-content">
+                            <h4>Lorem ipsum dolor sit amet</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod ut.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio-section py-5">
+        <div class="container">
+            <div class="portfolio-header text-center">
+                <h2 class="section-title">Выполненные работы</h2>
+                <p class="section-subtitle">
+                    Мы собрали информацию по грузам, которые мы уже доставили.<br>
+                    У нас специальный подход к каждому виду товаров.
+                </p>
+            </div>
+
+            <div id="portfolioCarousel" class="carousel slide portfolio-carousel" data-bs-ride="carousel" data-bs-interval="3000" data-bs-touch="true">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-6">
+                    <div class="portfolio-card portfolio-card-slider h-100">
+                        <div class="portfolio-image-wrap">
+                            <img src="./images/L10.png" alt="Станки и оборудование" class="img-fluid w-100">
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>Станки и оборудование</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod ut.</p>
+                            <span class="price">20 000 руб.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 d-none d-md-block">
+                    <div class="portfolio-card portfolio-card-slider h-100">
+                        <div class="portfolio-image-wrap">
+                            <img src="./images/L11.png" alt="Компоненты и запчасти" class="img-fluid w-100">
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>Компоненты и запчасти</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod ut.</p>
+                            <span class="price">18 000 руб.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-6">
+                    <div class="portfolio-card portfolio-card-slider h-100">
+                        <div class="portfolio-image-wrap">
+                            <img src="./images/L12.png" alt="Морские перевозки" class="img-fluid w-100">
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>Морские перевозки</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod ut.</p>
+                            <span class="price">20 000 руб.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 d-none d-md-block">
+                    <div class="portfolio-card portfolio-card-slider h-100">
+                        <div class="portfolio-image-wrap">
+                            <img src="./images/L10.png" alt="Контейнерные перевозки" class="img-fluid w-100">
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>Контейнерные перевозки</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod ut.</p>
+                            <span class="price">22 000 руб.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="carousel-indicators portfolio-indicators position-static mt-4">
+        <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Слайд 1"></button>
+        <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="1"
+            aria-label="Слайд 2"></button>
+    </div>
+
+     
+    
+</div>
+    </section>
+
+    <section class="stages-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">Этапы поставки</h2>
+
+            <div class="stage-item mb-4">
+                <div class="row align-items-center gy-3">
+                    <div class="col-12 col-md-4 text-center">
+                        <img src="./images/L13.png" alt="Stage 1" class="img-fluid rounded">
+                    </div>
+                    <div class="col-12 col-md-8">
+                        <div class="stage-content text-center text-md-start">
+                            <h4>Предложение от продавца</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut tricies eros in cursus turpis massa tincidunt. Venenatis urna cursus eget nunc scelerisque viverra mauris in.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stage-item mb-4">
+                <div class="row align-items-center gy-3">
+                    <div class="col-12 col-md-4 text-center">
+                        <img src="./images/L14.png" alt="Stage 2" class="img-fluid rounded">
+                    </div>
+                    <div class="col-12 col-md-8">
+                        <div class="stage-content text-center text-md-start">
+                            <h4>Доставка</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Elit dui tristique sollicitudin nibh sit amet. Ultrices eros in cursus turpis massa tincidunt. Venenatis urna cursus eget nunc scelerisque viverra mauris in.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stage-item">
+                <div class="row align-items-center gy-3">
+                    <div class="col-12 col-md-4 text-center">
+                        <img src="./images/L15.png" alt="Stage 3" class="img-fluid rounded">
+                    </div>
+                    <div class="col-12 col-md-8">
+                        <div class="stage-content text-center text-md-start">
+                            <h4>Установка у клиента</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Elit dui tristique sollicitudin nibh sit amet. Ultrices eros in cursus turpis massa tincidunt. Venenatis urna cursus eget nunc scelerisque viverra mauris in.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">Сотрудники компании</h2>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <div class="team-card h-100">
+                        <div class="team-image">
+                            <img src="./images/L25.png" alt="Антон Макаров" class="rounded-circle img-fluid">
+                        </div>
+                        <div class="team-info">
+                            <h4>Антон Макаров</h4>
+                            <p>Руководитель компании</p>
+                            <div class="social-links">
+                                <a href="#"><img src="./images/instagram.png" alt="Instagram" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/WK.png" alt="VK" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/IN.png" alt="LinkedIn" class="social-icon-img"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="team-card h-100">
+                        <div class="team-image">
+                            <img src="./images/L26.png" alt="Елена Валерьева" class="rounded-circle img-fluid">
+                        </div>
+                        <div class="team-info">
+                            <h4>Елена Валерьева</h4>
+                            <p>Главный бухгалтер</p>
+                            <div class="social-links">
+                                <a href="#"><img src="./images/instagram.png" alt="Instagram" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/WK.png" alt="VK" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/IN.png" alt="LinkedIn" class="social-icon-img"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="team-card h-100">
+                        <div class="team-image">
+                            <img src="./images/L27.png" alt="Иван Аркадьев" class="rounded-circle img-fluid">
+                        </div>
+                        <div class="team-info">
+                            <h4>Иван Аркадьев</h4>
+                            <p>Менеджер по закупкам</p>
+                            <div class="social-links">
+                                <a href="#"><img src="./images/instagram.png" alt="Instagram" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/WK.png" alt="VK" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/IN.png" alt="LinkedIn" class="social-icon-img"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="team-card h-100">
+                        <div class="team-image">
+                            <img src="./images/L28.png" alt="Борис Вавилов" class="rounded-circle img-fluid">
+                        </div>
+                        <div class="team-info">
+                            <h4>Борис Вавилов</h4>
+                            <p>Бухгалтер</p>
+                            <div class="social-links">
+                                <a href="#"><img src="./images/instagram.png" alt="Instagram" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/WK.png" alt="VK" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/IN.png" alt="LinkedIn" class="social-icon-img"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="team-card h-100">
+                        <div class="team-image">
+                            <img src="./images/L29.png" alt="Алина Кравец" class="rounded-circle img-fluid">
+                        </div>
+                        <div class="team-info">
+                            <h4>Алина Кравец</h4>
+                            <p>Сотрудник отдела кадров</p>
+                            <div class="social-links">
+                                <a href="#"><img src="./images/instagram.png" alt="Instagram" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/WK.png" alt="VK" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/IN.png" alt="LinkedIn" class="social-icon-img"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="team-card h-100">
+                        <div class="team-image">
+                            <img src="./images/L30.png" alt="Виктор Козуб" class="rounded-circle img-fluid">
+                        </div>
+                        <div class="team-info">
+                            <h4>Виктор Козуб</h4>
+                            <p>Менеджер по закупкам</p>
+                            <div class="social-links">
+                                <a href="#"><img src="./images/instagram.png" alt="Instagram" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/WK.png" alt="VK" class="social-icon-img"></a>
+                                <a href="#"><img src="./images/IN.png" alt="LinkedIn" class="social-icon-img"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">Наши контакты</h2>
+
+            <div class="row g-4">
+                <div class="col-12 col-lg-4">
+                    <div class="contact-info h-100">
+                        <div class="contact-item">
+                            <img src="./images/L31.png" alt="Phone" class="contact-icon-img">
+                            <div>
+                                <strong>Телефон</strong>
+                                <p>+7 8422 99 666 5</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <img src="./images/L32.png" alt="Email" class="contact-icon-img">
+                            <div>
+                                <strong>E-mail</strong>
+                                <p>info@pdv.ooo</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <img src="./images/L33.png" alt="WhatsApp" class="contact-icon-img">
+                            <div>
+                                <strong>Whatsapp</strong>
+                                <p>+86 158 666 95 616</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <img src="./images/L34.png" alt="Skype" class="contact-icon-img">
+                            <div>
+                                <strong>Skype</strong>
+                                <p>sxy-bolts.cn</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-8">
+                    <div class="company-info h-100">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-4">
+                                <label>Полное наименование:</label>
+                                <p>ООО "Поставщик Дальнего Востока"</p>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label>ИНН:</label>
+                                <p>7329023100</p>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label>КПП:</label>
+                                <p>732901001</p>
+                            </div>
+
+                            <div class="col-12 col-md-4">
+                                <label>ОГРН:</label>
+                                <p>1167325047162</p>
+                            </div>
+                            <div class="col-12 col-md-8">
+                                <label>Адрес:</label>
+                                <p>Россия, Ульяновская обл, территория Портовой Особой Экономической Зоны, проезд Первых Резидентов дом 3</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-form-section">
+        <div class="container-fluid p-0">
+            <div class="row g-0 align-items-stretch">
+                <div class="col-12 col-lg-6 contact-form-left">
+                    <div class="form-wrapper">
+                        <h2>Свяжитесь с нами</h2>
+                        <form>
+                            <div class="form-group-custom">
+                                <input type="text" class="form-control-custom" placeholder="Опишите задачу...">
+                            </div>
+
+                            <div class="form-group-custom">
+                                <input type="text" class="form-control-custom" placeholder="Ваше имя">
+                            </div>
+
+                            <div class="form-group-custom">
+                                <input type="tel" class="form-control-custom" placeholder="Телефон">
+                            </div>
+
+                            <div class="form-group-custom">
+                                <input type="email" class="form-control-custom" placeholder="E-mail">
+                            </div>
+
+                            <div class="file-upload-custom">
+                                <img src="./images/add1.png" alt="Attach" class="file-icon-custom">
+                                <span>Прикрепите ТЗ</span>
+                            </div>
+
+                            <div class="file-upload-custom">
+                                <img src="./images/add2.png" alt="Image" class="file-icon-custom">
+                                <span>Добавьте фото товара</span>
+                            </div>
+
+                            <button type="submit" class="btn-submit-custom w-100">Отправить заявку</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 d-none d-lg-block contact-form-right">
+                    <img src="./images/L35.png" alt="Port" class="img-fluid w-100 h-100 object-fit-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
